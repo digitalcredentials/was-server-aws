@@ -2,7 +2,7 @@
   "name": "was-server-aws",
   "version": "1.0.0",
   "license": "MIT",
-  "description": "Wallet Attached Storage server on AWS SAM",
+  "description": "Portable Web Spaces (PWS, formerly Wallet Attached Storage) server on AWS SAM",
   "private": true,
   "type": "module",
   "scripts": {

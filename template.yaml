@@ -1,6 +1,6 @@
 AWSTemplateFormatVersion: '2010-09-09'
 Transform: AWS::Serverless-2016-10-31
-Description: Wallet Attached Storage API (WAS v0.5)
+Description: Portable Web Spaces API (PWS v0.5, formerly Wallet Attached Storage)
 
 Parameters:
   # Base URL that provisioned space URLs are built from; a space's registry

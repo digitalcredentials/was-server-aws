@@ -1,15 +1,16 @@
-# Wallet Attached Storage (WAS) server
+# Portable Web Spaces (PWS) server
 
 > [!IMPORTANT]
 > **Alpha.** This is part of the Learner Credential Wallet alpha, an early test
 > version. It may change without notice. We read issues, but may not answer or
 > fix them during the alpha.
 
-An implementation of the [W3C CCG Wallet Attached Storage specification](https://w3c-ccg.github.io/wallet-attached-storage-spec/)
-v0.5 on AWS: one Lambda function per endpoint behind an API Gateway HTTP
-API, a gateway authorizer that verifies capability invocations, a layer of
-shared code, each Space in its own S3 bucket, and the Space registry in
-DynamoDB. The reference client is [`@interop/was-client`](https://www.npmjs.com/package/@interop/was-client)
+An implementation of the [W3C CCG Portable Web Spaces (PWS) specification](https://w3c-ccg.github.io/portable-web-spaces-spec/)
+v0.5 on AWS (PWS was formerly called Wallet Attached Storage, or WAS, which
+is where this repository and its `was-*` names come from): one Lambda
+function per endpoint behind an API Gateway HTTP API, a gateway authorizer
+that verifies capability invocations, a layer of shared code, each Space in
+its own S3 bucket, and the Space registry in DynamoDB. The reference client is [`@interop/was-client`](https://www.npmjs.com/package/@interop/was-client)
 (0.93 and later), which is what the Learner Credential Wallet uses; the live
 conformance check in [test/live.mjs](test/live.mjs) drives this server
 through that client.
@@ -802,7 +803,7 @@ response deliberately says only `404`.
 
 ## Resources
 
-- [WAS specification](https://w3c-ccg.github.io/wallet-attached-storage-spec/)
+- [PWS specification](https://w3c-ccg.github.io/portable-web-spaces-spec/)
 - [@interop/was-client](https://github.com/interop-alliance/was-client)
 - [AWS SAM developer guide](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html)
 
